@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aaryadeep Bastola — Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#f8fafc;color:#0f172a;line-height:1.7}
+
+/* Navigation */
+nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid #e2e8f0;padding:1rem 6%}
+.nav-in{max-width:1060px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;font-size:1.18rem;display:flex;align-items:center;gap:.5rem;letter-spacing:-.3px}
+.dot{width:10px;height:10px;background:#06b6d4;border-radius:50%}
+.links{display:flex;gap:1.8rem}
+.links a{text-decoration:none;font-size:.94rem;font-weight:600;color:#475569;transition:.2s}
+.links a:hover{color:#0891b2}
+
+/* Layout */
+.wrap{max-width:1060px;margin:0 auto;padding:0 6%}
+section{padding:4.8rem 0}
+.kicker{font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;color:#0891b2;margin-bottom:.35rem;display:block}
+h2{font-size:2.1rem;font-weight:800;margin-bottom:.75rem;letter-spacing:-.5px}
+.lead{color:#475569;font-size:1.05rem;max-width:720px;margin-bottom:2.4rem}
+
+/* Hero */
+.hero{background:linear-gradient(180deg,#ffffff 0%,#ecfeff 100%);border-bottom:1px solid #cffafe;padding:5rem 0}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.5rem;align-items:center}
+.badge{display:inline-block;background:#cffafe;color:#0e7490;font-size:.8rem;font-weight:700;padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:3.1rem;font-weight:900;line-height:1.12;letter-spacing:-1px;margin-bottom:1rem}
+.hero h1 span{color:#06b6d4}
+.hero p{color:#475569;font-size:1.08rem;margin-bottom:1.5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{background:#fff;border:1px solid #a5f3fc;color:#0e7490;font-size:.82rem;font-weight:600;padding:.3rem .85rem;border-radius:999px}
+
+/* Profile Card */
+.stat-card{background:#fff;border:1px solid #e2e8f0;border-top:4px solid #06b6d4;border-radius:16px;padding:1.6rem;box-shadow:0 10px 25px rgba(15,23,42,.04)}
+.stat-card h3{font-size:.82rem;text-transform:uppercase;letter-spacing:1px;color:#0891b2;margin-bottom:.75rem}
+.row{display:flex;justify-content:space-between;padding:.55rem 0;border-bottom:1px solid #f1f5f9;font-size:.92rem}
+.row:last-child{border-bottom:none}
+.row span{color:#64748b}
+
+/* Birthplace Section */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:1.5rem}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:1.75rem;box-shadow:0 4px 12px rgba(15,23,42,.02);transition:.2s}
+.card:hover{border-color:#67e8f9;transform:translateY(-3px)}
+.card h3{font-size:1.18rem;font-weight:700;margin-bottom:.5rem}
+.card p{color:#475569;font-size:.95rem}
+.fact{background:#f0fdfa;border-left:3px solid #06b6d4;padding:.65rem .95rem;border-radius:8px;font-size:.9rem;margin-top:.85rem}
+
+/* Interests Section */
+.alt{background:#ffffff;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0}
+.focus-box{background:#f8fafc;border:1px solid #e2e8f0;border-left:5px solid #06b6d4;border-radius:18px;padding:2.2rem;margin-bottom:1.8rem}
+.focus-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:start}
+.pill-sm{display:inline-block;background:#ecfeff;color:#0891b2;font-size:.78rem;font-weight:700;padding:.28rem .75rem;border-radius:6px;margin-bottom:.65rem;text-transform:uppercase;letter-spacing:.8px}
+.focus-box h3{font-size:1.55rem;font-weight:800;margin-bottom:.75rem}
+.focus-box p{color:#475569;font-size:1rem;margin-bottom:.9rem}
+.side-list{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:1.3rem}
+.side-list h4{font-size:.8rem;text-transform:uppercase;letter-spacing:1px;color:#0891b2;margin-bottom:.65rem}
+.side-list ul{list-style:none}
+.side-list li{font-size:.9rem;font-weight:600;color:#334155;padding:.45rem 0;border-bottom:1px solid #f1f5f9}
+.side-list li:last-child{border-bottom:none}
+.side-list li::before{content:"• ";color:#06b6d4;font-weight:900}
+
+/* Interactive Tabs inside Interests */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.tab{background:#fff;border:1px solid #cbd5e1;color:#334155;font-weight:600;font-size:.84rem;padding:.4rem .9rem;border-radius:8px;cursor:pointer;transition:.2s}
+.tab.active,.tab:hover{background:#06b6d4;color:#fff;border-color:#06b6d4}
+.tab-out{background:#fff;border:1px solid #cffafe;border-radius:10px;padding:1rem;font-size:.92rem;color:#1e293b}
+
+/* Footer */
+footer{background:#0f172a;color:#94a3b8;text-align:center;padding:2.5rem 6%;font-size:.9rem}
+footer strong{color:#fff;display:block;font-size:1.05rem;margin-bottom:.2rem}
+
+@media(max-width:850px){
+.hero-grid,.g2,.g3,.focus-grid{grid-template-columns:1fr}
+.hero h1{font-size:2.3rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-in">
+        <div class="brand"><span class="dot"></span> Aaryadeep Bastola</div>
+        <div class="links">
+            <a href="#birthplace">Birthplace</a>
+            <a href="#interests">Interests</a>
+        </div>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="wrap hero-grid">
+        <div>
+            <span class="badge">Fulbari, Pokhara-11, Nepal</span>
+            <h1>Hi, I'm <span>Aaryadeep Bastola</span></h1>
+            <p>I am a Class 8 student and the youngest child in my family. Born in Fulbari, Pokhara-11, I spend my time building my technological skills and following Formula One motorsports.</p>
+            <div class="tags">
+                <span class="tag">Class 8 Student</span>
+                <span class="tag">Youngest Child</span>
+                <span class="tag">Technology</span>
+                <span class="tag">Formula One</span>
+            </div>
+        </div>
+        <div class="stat-card">
+            <h3>Profile Overview</h3>
+            <div class="row"><span>Name</span><strong>Aaryadeep Bastola</strong></div>
+            <div class="row"><span>Birthplace</span><strong>Fulbari, Pokhara-11</strong></div>
+            <div class="row"><span>Region</span><strong>Gandaki Province, Nepal</strong></div>
+            <div class="row"><span>Education</span><strong>Class 8 Student</strong></div>
+            <div class="row"><span>Family</span><strong>Youngest Child</strong></div>
+            <div class="row"><span>Core Focus</span><strong>Technology &amp; Formula One</strong></div>
+        </div>
+    </div>
+</header>
+
+<section id="birthplace">
+    <div class="wrap">
+        <span class="kicker">01 // Roots</span>
+        <h2>Birthplace: Fulbari, Pokhara-11</h2>
+        <p class="lead">Growing up in Pokhara—surrounded by snow-capped Himalayan peaks, deep river gorges, and calm lakes—has shaped where I come from.</p>
+
+        <div class="g2">
+            <div class="card">
+                <h3>Fulbari &amp; Daily Surroundings</h3>
+                <p>I was born in Fulbari, Ward No. 11 of Pokhara Metropolitan City in Gandaki Province, Nepal. Known for its elevated viewpoints, quiet residential areas, and academic surroundings, Fulbari offers clear morning views of the Annapurna Himalayan range.</p>
+                <div class="fact"><strong>Neighborhood:</strong> Fulbari, Ward 11, Pokhara Metropolitan City</div>
+            </div>
+            <div class="card">
+                <h3>The Pokhara Valley</h3>
+                <p>Pokhara is famous across Nepal for its dramatic natural beauty, where the valley floor rises rapidly toward 8,000-meter Himalayan peaks, carved by glacial rivers and dotted with freshwater lakes.</p>
+                <div class="fact"><strong>Province &amp; Country:</strong> Gandaki Province, Nepal</div>
+            </div>
+        </div>
+
+        <div class="g3">
+            <div class="card">
+                <h3>Machhapuchhre (Fishtail)</h3>
+                <p>The iconic twin-summit Himalayan peak clearly visible from Fulbari on crisp mornings.</p>
+            </div>
+            <div class="card">
+                <h3>Pokhara Lakeside &amp; Phewa</h3>
+                <p>The scenic shoreline of Nepal's second-largest lake, reflecting the surrounding green hills and snowy peaks.</p>
+            </div>
+            <div class="card">
+                <h3>Seti Gandaki Gorge</h3>
+                <p>A deep, narrow canyon carved straight through Pokhara city by glacial waters flowing down from the Himalayas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="interests" class="alt">
+    <div class="wrap">
+        <span class="kicker">02 // Core Passions</span>
+        <h2>Interests: Technology  </h2>
+        <p class="lead">A closer look at the two areas I spend the most time exploring, learning about, and following.</p>
+
+        <!-- Technology Deep Dive -->
+        <div class="focus-box">
+            <div class="focus-grid">
+                <div>
+                    <span class="pill-sm">Digital Skills &amp; Building</span>
+                    <h3>Technology &amp; Web Development</h3>
+                    <p>I am actively working to improve my technological skills so I can understand how modern websites, apps, and digital tools are built behind the scenes. Instead of only browsing the web, I enjoy learning how to structure clean pages, design responsive layouts, and add interactive features.</p>
+                    <p>Building personal projects like this portfolio lets me practice organizing ideas cleanly and turning them into real, working web pages.</p>
+
+                    <div class="tabs">
+                        <button class="tab active" onclick="showInfo('tech1',this)">Web Design</button>
+                        <button class="tab" onclick="showInfo('tech2',this)">Coding Basics</button>
