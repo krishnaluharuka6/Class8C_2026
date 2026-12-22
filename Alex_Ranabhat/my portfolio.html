@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Ranabhat | My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        /* Navigation */
+        nav {
+            background: #101b35;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Home Section */
+        .home {
+            min-height: 85vh;
+            background: linear-gradient(135deg,
+                #101b35, #164e63);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .home h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .home h1 span {
+            color: #38bdf8;
+        }
+
+        .home p {
+            font-size: 18px;
+            max-width: 600px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 25px;
+            background: #38bdf8;
+            color: #101b35;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 65px 10%;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 32px;
+            color: #0e7490;
+            margin-bottom: 30px;
+        }
+
+        /* About */
+        .about {
+            text-align: center;
+            line-height: 1.9;
+            font-size: 17px;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 280px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 18px #00000015;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px #00000025;
+        }
+
+        .card h3 {
+            color: #0891b2;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            line-height: 1.7;
+        }
+
+        /* School */
+        .school {
+            background: #e0f2fe;
+            text-align: center;
+            line-height: 2;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+            background: #101b35;
+            color: white;
+        }
+
+        .contact h2 {
+            color: #38bdf8;
+        }
+
+        footer {
+            background: #080f20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        /* Mobile Responsive */
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .home h1 {
+                font-size: 34px;
+            }
+
+            section {
+                padding: 45px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>Alex.</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#school">School</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <div class="home" id="home">
+        <p>WELCOME TO MY PERSONAL PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Alex Ranabhat</span></h1>
+
+        <p>
+            I am a Grade 8 student who loves learning,
+            exploring new ideas and building a bright future.
+        </p>
+
+        <a href="#about" class="btn">Explore My Profile</a>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="heading">About Me</h2>
+
+        <div class="about">
+            <p>
+                Hello! My name is <b>Alex Ranabhat</b>.
+                I am 14 years old and I was born in
+                January 2011.
+
+                I am currently studying in Grade 8.
+                I am a student who believes in learning
+                new things, gaining knowledge and
+                improving my skills every day.
+
+                My goal is to become a successful person
+                and make my family proud.
+            </p>
+        </div>
+    </section>
+
+    <!-- Personal Information -->
+    <section>
+        <h2 class="heading">My Information</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>👤 Personal Details</h3>
+                <p>
+                    Name: Alex Ranabhat<br>
+                    Age: 14 Years<br>
+                    Birthday: January 2011<br>
+                    Profession: Student
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📚 Education</h3>
+                <p>
+                    School: Global Collegiate School<br>
+                    Current Grade: Grade 8<br>
+                    Status: Student
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🎯 My Goals</h3>
+                <p>
+                    To gain more knowledge,
+                    develop new skills,
+                    achieve my dreams and
+                    become a successful person.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2 class="heading">My Education</h2>
+
+        <div class="about">
+            <p>
+                Education plays an important role in my life.
+                I believe that learning is the key to success.
+                I am currently studying in Grade 8, where I
+                learn different subjects and develop my
+                knowledge and creativity.
+            </p>
+        </div>
+    </section>
+
+    <!-- School Section -->
+    <section class="school" id="school">
+        <h2 class="heading">My School</h2>
+
+        <h2>Global Collegiate School</h2>
+
+        <p>
+            My school provides good facilities along
+            with quality education.
+
+            It helps students improve their knowledge,
+            creativity, discipline and confidence.
+
+            I feel proud to be a student of
+            Global Collegiate School.
+        </p>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section>
+        <h2 class="heading">My Interests</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>💻 Technology</h3>
+                <p>
+                    I am interested in computers
+                    and learning new technologies.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📖 Learning</h3>
+                <p>
+                    I enjoy gaining knowledge
+                    and discovering new things.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 Future Dreams</h3>
+                <p>
+                    I want to improve myself
+                    and achieve great things
+                    in the future.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Thank You!</h2>
+
+        <p>
+            Thank you for visiting my personal portfolio.
+        </p>
+
+        <p>
+            Keep learning, keep growing and never give up!
+        </p>
+
+        <a href="#home" class="btn">Back to Top ↑</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Alex Ranabhat |
+            My Personal Portfolio
+        </p>
+        <p>Designed with HTML and CSS ❤️</p>
+    </footer>
+
+</body>
+</html>
